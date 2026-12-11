@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "NutriChef AI",
+    "slug": "nutrichef-ai",
+    "scheme": "nutrichef",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.nutrichef.ai" },
+    "android": { "package": "com.nutrichef.ai" },
+    "plugins": ["expo-secure-store"]
+  }
+}
